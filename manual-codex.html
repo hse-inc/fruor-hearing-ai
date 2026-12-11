@@ -66,15 +66,35 @@ footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);font
 
 <main class="wrap">
 <nav class="toc">
- <a href="#flow"><b>1</b>全体の流れ</a>
- <a href="#every"><b>2</b>毎回の手順</a>
- <a href="#setup"><b>3</b>最初に1回だけの準備</a>
+ <a href="#setup"><b>1</b>最初に1回だけの準備</a>
+ <a href="#flow"><b>2</b>全体の流れ</a>
+ <a href="#every"><b>3</b>毎回の手順</a>
  <a href="#check"><b>4</b>記入したあとの確認</a>
  <a href="#trouble"><b>5</b>うまくいかないとき</a>
  <a href="#rule"><b>6</b>注意すること</a>
 </nav>
 
-<section id="flow"><h2><span class="num">1</span>全体の流れ</h2>
+<section id="setup"><h2><span class="num">1</span>最初に1回だけの準備</h2>
+<p class="lead">パソコン1台につき1回だけです。</p>
+
+<div class="step"><span class="n num">1</span><div class="body">
+<h3>キットのフォルダを置く</h3>
+<p>下の URL からキット（zip）をダウンロードし、ダブルクリックして展開します。できた <code>ヒアリングシート作成キット</code> のフォルダを、パソコンの使いやすい場所（デスクトップなど）に置きます。中のファイルは書き換えないでください。</p>
+<div class="box tip"><b>キットのダウンロード（Codex 版）</b><p><a href="https://drive.google.com/file/d/1tCAkIgi35W4bPi7a2EdfHcQI6ukvfDpR/view?usp=drivesdk">https://drive.google.com/file/d/1tCAkIgi35W4bPi7a2EdfHcQI6ukvfDpR/view?usp=drivesdk</a></p><p>開いた画面の右上の <span class="ui">ダウンロード</span> を押します。</p></div>
+</div></div>
+
+<div class="step"><span class="n num">2</span><div class="body">
+<h3>Codex に Google Drive をつなぐ</h3>
+<ol>
+<li>ChatGPT（アプリかブラウザ）の <span class="ui">プラグイン</span> を開き、<span class="ui">Google Drive</span> の <span class="ui">＋</span> を押す</li>
+<li>出てきた画面で <span class="ui">Google ドライブ</span> だけをオンにし、Gmail・カレンダー・コンタクトはオフにする</li>
+<li><span class="ui">Google に接続</span> → 自分の Google アカウントを選び、出てきた権限に<b>すべてチェック</b>を入れて許可する</li>
+</ol>
+<div class="box warn"><b>権限のチェックを外すと書き込めません</b><p>ChatGPT が求めるのは、ドライブ・ドキュメント・スプレッドシート・スライドの読み書きです。Codex がシートに書くのは、頼んだシートだけです。</p></div>
+</div></div>
+</section>
+
+<section id="flow"><h2><span class="num">2</span>全体の流れ</h2>
 <p class="lead">1件あたりの操作は、文字起こしをフォルダに入れる・Codex に頼む・書き込みを了承する、の3つです。</p>
 <table>
 <thead><tr><th>やること</th><th>使うもの</th></tr></thead>
@@ -86,8 +106,8 @@ footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);font
 </table>
 </section>
 
-<section id="every"><h2><span class="num">2</span>毎回の手順</h2>
-<p class="lead">「最初に1回だけの準備」（3章）が済んでいる前提です。</p>
+<section id="every"><h2><span class="num">3</span>毎回の手順</h2>
+<p class="lead">「最初に1回だけの準備」（1章）が済んでいる前提です。</p>
 
 <div class="step"><span class="n num">1</span><div class="body">
 <h3>ひな形をコピーして、案件のシートを作る</h3>
@@ -131,26 +151,6 @@ footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);font
 </div></div>
 </section>
 
-<section id="setup"><h2><span class="num">3</span>最初に1回だけの準備</h2>
-<p class="lead">パソコン1台につき1回だけです。</p>
-
-<div class="step"><span class="n num">1</span><div class="body">
-<h3>キットのフォルダを置く</h3>
-<p>下の URL からキット（zip）をダウンロードし、ダブルクリックして展開します。できた <code>ヒアリングシート作成キット</code> のフォルダを、パソコンの使いやすい場所（デスクトップなど）に置きます。中のファイルは書き換えないでください。</p>
-<div class="box tip"><b>キットのダウンロード（Codex 版）</b><p><a href="https://drive.google.com/file/d/1tCAkIgi35W4bPi7a2EdfHcQI6ukvfDpR/view?usp=drivesdk">https://drive.google.com/file/d/1tCAkIgi35W4bPi7a2EdfHcQI6ukvfDpR/view?usp=drivesdk</a></p><p>開いた画面の右上の <span class="ui">ダウンロード</span> を押します。</p></div>
-</div></div>
-
-<div class="step"><span class="n num">2</span><div class="body">
-<h3>Codex に Google Drive をつなぐ</h3>
-<ol>
-<li>ChatGPT（アプリかブラウザ）の <span class="ui">プラグイン</span> を開き、<span class="ui">Google Drive</span> の <span class="ui">＋</span> を押す</li>
-<li>出てきた画面で <span class="ui">Google ドライブ</span> だけをオンにし、Gmail・カレンダー・コンタクトはオフにする</li>
-<li><span class="ui">Google に接続</span> → 自分の Google アカウントを選び、出てきた権限に<b>すべてチェック</b>を入れて許可する</li>
-</ol>
-<div class="box warn"><b>権限のチェックを外すと書き込めません</b><p>ChatGPT が求めるのは、ドライブ・ドキュメント・スプレッドシート・スライドの読み書きです。Codex がシートに書くのは、頼んだシートだけです。</p></div>
-</div></div>
-</section>
-
 <section id="check"><h2><span class="num">4</span>記入したあとの確認</h2>
 <p class="lead">AI の記入は下書きです。先方に出す前に、必ずディレクターが確認してください。</p>
 <table>
@@ -166,7 +166,7 @@ footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);font
 <section id="trouble"><h2><span class="num">5</span>うまくいかないとき</h2>
 <table>
 <thead><tr><th>出たこと</th><th>やること</th></tr></thead>
-<tr><td>「Google Drive を接続してください」</td><td>3章の手順2をやり直します。権限のチェックがすべて入っているか確かめてください。</td></tr>
+<tr><td>「Google Drive を接続してください」</td><td>1章の手順2をやり直します。権限のチェックがすべて入っているか確かめてください。</td></tr>
 <tr><td>「文字起こしのファイルを入れてください」</td><td><code>文字起こしを入れる</code> フォルダに .txt が入っているか確かめてください。</td></tr>
 <tr><td>「タブが見つかりません」</td><td>タブの名前（基本情報シート・採用LP(提出用)）を変えると動きません。元の名前に戻してください。</td></tr>
 <tr><td>「シートで見つからなかった欄」</td><td>見出しの文字を変えた欄は見つけられません。ひな形の見出しのままか確かめてください。</td></tr>
